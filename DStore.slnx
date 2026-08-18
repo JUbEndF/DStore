@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DStore.Cli/DStore.Cli.csproj" />
+    <Project Path="src/DStore.Core/DStore.Core.csproj" />
+    <Project Path="src/DStore.Node/DStore.Node.csproj" />
+    <Project Path="src/DStore.Storage/DStore.Storage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DStore.Core.Tests/DStore.Core.Tests.csproj" />
+    <Project Path="tests/DStore.Storage.Tests/DStore.Storage.Tests.csproj" />
+  </Folder>
+</Solution>
